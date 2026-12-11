@@ -692,6 +692,43 @@ caption{caption-side:bottom;text-align:left;padding:10px 14px;font-size:13px;col
 .is-light .fm-t{background-image:linear-gradient(180deg,#e63946 0,#a8192b 100%);filter:drop-shadow(0 4px 0 rgba(0,0,0,.08))}.is-light .fm-y{color:#a86f00;text-shadow:none}.is-light .fm-sp{background:#e63946;filter:none}
 @media(prefers-reduced-motion:reduce){.garland .tinsel,.fm-sp{animation:none}}
 
+/* ===== v2: правки оформления ===== */
+.hdr-faq{display:none;margin-inline:auto;white-space:nowrap}
+@media(max-width:1020px){.hdr-faq{display:inline-flex}}
+@media(max-width:380px){.hdr-faq span{display:none}.hdr-faq{width:44px;padding:0}}
+.giftbox{width:30%!important;max-width:150px!important}
+@media(max-width:700px){.giftbox{width:34%!important}}
+.s-ny .band{border-block:0;box-shadow:inset 0 30px 40px -34px rgba(79,157,255,.22)}
+.s-ny .band::before{top:-23px;height:24px;background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='24' viewBox='0 0 180 24'><path d='M0 24V15C16 5 34 5 52 13s38 8 58-2 44-6 70 4v9z' fill='white'/></svg>") 0 0/180px 24px repeat-x;filter:drop-shadow(0 -3px 7px rgba(120,170,255,.3));opacity:.95}
+.s-ny .band::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;pointer-events:none;background:linear-gradient(90deg,transparent,var(--line-2),transparent)}
+.plus{width:30px;height:30px;border-radius:50%;align-self:center;background:var(--panel);border:1px solid var(--line);color:var(--link);font-size:18px;line-height:1}
+@media(max-width:700px){.formula{gap:8px}.plus{margin:0 auto}}
+.foot-scape{position:relative;height:auto;display:block}
+.foot-scape::after{content:"";position:absolute;left:0;right:0;bottom:0;height:calc(min(100vw,640px)/6);background:linear-gradient(#f1f8ff,#b9d5f3);z-index:0}
+.fs-bg{position:absolute;left:0;bottom:0;width:100%;height:70%;z-index:0}
+.fs-story{position:relative;z-index:1;display:block;width:min(100%,640px);height:auto;margin:0 auto;overflow:visible}
+.fs-story .win{opacity:.85;animation:wfl 3.4s ease-in-out infinite}.fs-story .winx{opacity:0;animation:wx 180s linear infinite;animation-delay:calc(110s + var(--off,0s))}
+.fs-story .sm circle{opacity:0;animation:smk 6s ease-out infinite}.fs-story .sm circle:nth-child(2){animation-delay:2s}.fs-story .sm circle:nth-child(3){animation-delay:4s}
+.fs-story .lg{transform-box:fill-box;transform-origin:50% 0;animation:lgs .5s ease-in-out infinite alternate}.fs-story .lg.b{animation-direction:alternate-reverse}
+.fs-story .hop{animation:hp .8s ease-in-out infinite}.fs-story .wv{transform-box:fill-box;transform-origin:0 100%;animation:wvv .6s ease-in-out infinite alternate}.fs-story .tl{transform-box:fill-box;transform-origin:100% 100%;animation:wvv .3s ease-in-out infinite alternate}
+.fs-story .pm,.fs-story .ch,.fs-story .dg,.fs-story .sl,.fs-story .st{opacity:0;transform-origin:0 0}
+.fs-story .pm{animation:pm 180s linear infinite;animation-delay:var(--off,0s)}
+.fs-story .ch{animation:ch 180s linear infinite;animation-delay:calc(50s + var(--off,0s))}.fs-story .dg{animation:dg 180s linear infinite;animation-delay:calc(50s + var(--off,0s))}
+.fs-story .sl{animation:sl 180s linear infinite;animation-delay:calc(110s + var(--off,0s))}.fs-story .st{animation:st 180s linear infinite;animation-delay:calc(110s + var(--off,0s))}
+.fs-story .toy,.fs-story .gf{transform-box:fill-box;transform-origin:center;opacity:0;animation:toy 180s linear infinite backwards;animation-delay:calc(var(--d) + var(--off,0s))}
+.fs-story .gf{animation-name:gf}
+@keyframes wfl{50%{opacity:.65}}@keyframes wx{0%,11.5%{opacity:0}12.5%,15%{opacity:.9}16%,100%{opacity:0}}
+@keyframes smk{0%{opacity:.7;transform:translate(0,0) scale(.6)}100%{opacity:0;transform:translate(14px,-40px) scale(1.8)}}
+@keyframes lgs{from{transform:rotate(-24deg)}to{transform:rotate(24deg)}}@keyframes hp{50%{transform:translateY(-3px)}}@keyframes wvv{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
+@keyframes toy{0%{opacity:0;transform:scale(.2)}1.5%{opacity:1;transform:scale(1.25)}2.5%{transform:scale(1)}85%{opacity:1;transform:scale(1)}87%,100%{opacity:0}}
+@keyframes gf{0%{opacity:0;transform:scale(0)}1.5%{opacity:1;transform:scale(1.2)}2.5%{transform:scale(1)}25%{opacity:1}27%,100%{opacity:0}}
+@keyframes pm{0%{opacity:0;transform:translate(-90px,250px)}1%{opacity:1;transform:translate(-90px,250px)}7%,16%{transform:translate(262px,250px)}16.01%{transform:translate(262px,250px) scaleX(-1)}22%{transform:translate(-90px,250px) scaleX(-1)}22.1%,100%{opacity:0;transform:translate(-90px,250px)}}
+@keyframes ch{0%{opacity:0;transform:translate(700px,250px)}1%{opacity:1;transform:translate(700px,250px)}6%,24%{transform:translate(458px,250px)}30%{transform:translate(720px,250px)}30.1%,100%{opacity:0;transform:translate(720px,250px)}}
+@keyframes dg{0%{opacity:0;transform:translate(700px,250px) scaleX(-1)}1%{opacity:1;transform:translate(700px,250px) scaleX(-1)}6%{transform:translate(520px,250px) scaleX(-1)}9%{transform:translate(410px,250px) scaleX(-1)}9.01%{transform:translate(410px,250px)}12%{transform:translate(530px,250px)}12.01%{transform:translate(530px,250px) scaleX(-1)}15%{transform:translate(405px,250px) scaleX(-1)}15.01%{transform:translate(405px,250px)}18%{transform:translate(540px,250px)}18.01%{transform:translate(540px,250px) scaleX(-1)}21%,24%{transform:translate(490px,250px) scaleX(-1)}24.01%{transform:translate(490px,250px)}30%{transform:translate(730px,250px)}30.1%,100%{opacity:0;transform:translate(730px,250px)}}
+@keyframes sl{0%{opacity:0;transform:translate(700px,8px)}1%{opacity:1;transform:translate(700px,8px)}6%,20%{transform:translate(112px,108px)}28%{transform:translate(-140px,8px)}28.1%,100%{opacity:0;transform:translate(-140px,8px)}}
+@keyframes st{0%{opacity:0;transform:translate(708px,-6px)}1%{opacity:1;transform:translate(708px,-6px)}6%,7%{transform:translate(122px,94px)}8%{transform:translate(158px,72px)}9%{transform:translate(189px,98px)}12%{transform:translate(189px,134px)}12.1%,15%{opacity:0;transform:translate(189px,134px)}15.1%{opacity:1;transform:translate(189px,134px)}17%,18%{transform:translate(189px,98px)}19%{transform:translate(158px,72px)}20%{transform:translate(122px,94px)}28%{transform:translate(-130px,-6px)}28.1%,100%{opacity:0;transform:translate(-130px,-6px)}}
+@media(prefers-reduced-motion:reduce){.fs-story *{animation:none!important}.fs-story .pm,.fs-story .ch,.fs-story .dg,.fs-story .sl,.fs-story .st{display:none}.fs-story .toy,.fs-story .gf{opacity:1}}
+
 </style>
 </head>
 <body>
@@ -714,6 +751,7 @@ caption{caption-side:bottom;text-align:left;padding:10px 14px;font-size:13px;col
       <a href="#faq" data-nav>Вопросы</a>
       <a href="#contacts" data-nav>Контакты</a>
     </nav>
+    <a class="btn btn-sm btn-ghost hdr-faq" href="#faq" data-nav><svg class="i" aria-hidden="true"><use href="#i-help"/></svg><span>Частые вопросы</span></a>
     <div class="hdr-act">
       <button class="icon-btn" id="themeBtn" type="button" aria-label="Сменить тему">
         <svg class="i only-dark"><use href="#i-sun"/></svg><svg class="i only-light"><use href="#i-moon"/></svg>
@@ -1108,7 +1146,34 @@ caption{caption-side:bottom;text-align:left;padding:10px 14px;font-size:13px;col
 </main>
 
 <footer class="footer">
-<div class="foot-scape" aria-hidden="true"><svg viewBox="0 18 1440 142" preserveAspectRatio="xMidYMax slice"><use href="#scape-f" x="0" y="18" width="1440" height="142"/></svg></div>
+<div class="foot-scape" aria-hidden="true"><svg class="fs-bg" viewBox="0 18 1440 142" preserveAspectRatio="xMidYMax slice"><use href="#scape-f" x="0" y="18" width="1440" height="142"/></svg><svg class="fs-story" viewBox="0 0 600 300" role="img" aria-label="Новогодняя сказка: почтальон наряжает ёлку, собака играет с ребёнком, Дед Мороз спускается в трубу домика Щелкунчика">
+<defs><linearGradient id="fsg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1f8ff"/><stop offset="1" stop-color="#b9d5f3"/></linearGradient>
+<g id="fsd"><ellipse rx="14" ry="7" fill="#8a5a33"/><circle cx="-14" cy="-8" r="5" fill="#8a5a33"/><circle cx="-18" cy="-8" r="1.8" fill="#e63946"/><path d="M-14-12l-4-8m4 8l3-8" stroke="#5a3322" fill="none" stroke-width="1.5"/><path d="M-8 6v9M8 6v9" stroke="#5a3322" stroke-width="2.5"/></g></defs>
+<circle cx="548" cy="44" r="15" fill="#fff6d6" opacity=".9"/>
+<g class="sm"><circle cx="193" cy="96" r="5" fill="#dbe8ff"/><circle cx="193" cy="96" r="5" fill="#dbe8ff"/><circle cx="193" cy="96" r="5" fill="#dbe8ff"/></g>
+<polygon points="26,160 125,98 224,160" fill="#7a1a21"/><polygon points="26,160 125,98 224,160 214,162 125,110 36,162" fill="#f1f8ff"/>
+<rect x="40" y="158" width="170" height="92" rx="4" fill="#b3262e"/><rect x="40" y="158" width="9" height="92" fill="#f1f8ff" opacity=".9"/><rect x="201" y="158" width="9" height="92" fill="#f1f8ff" opacity=".9"/>
+<path d="M105 250v-30a20 20 0 0 1 40 0v30z" fill="#5a3322"/><circle cx="138" cy="236" r="2.5" fill="#ffd166"/>
+<rect class="win" x="58" y="180" width="30" height="28" rx="4" fill="#ffd166"/><rect class="win" x="162" y="180" width="30" height="28" rx="4" fill="#ffd166"/>
+<rect class="winx" x="54" y="176" width="38" height="36" rx="8" fill="#fff8d8"/><rect class="winx" x="158" y="176" width="38" height="36" rx="8" fill="#fff8d8"/>
+<path d="M73 180v28M58 194h30M177 180v28M162 194h30" stroke="#7a1a21" stroke-width="2"/>
+<g transform="translate(22 250)"><rect x="-5" y="-12" width="4" height="12" fill="#f1f8ff"/><rect x="1" y="-12" width="4" height="12" fill="#f1f8ff"/><rect x="-6" y="-30" width="12" height="19" rx="3" fill="#e63946"/><rect x="-6" y="-21" width="12" height="3" fill="#ffd166"/><circle cy="-36" r="5" fill="#f6d2b0"/><rect x="-5" y="-55" width="10" height="16" rx="2" fill="#241a2e"/><rect x="-5" y="-45" width="10" height="3" fill="#ffd166"/></g>
+<g class="st"><rect x="-5" y="-14" width="10" height="14" rx="3" fill="#e63946"/><rect x="-5" y="-6" width="10" height="2" fill="#2b1a10"/><circle cy="-18" r="5" fill="#f6d2b0"/><path d="M-4-16q4 7 8 0z" fill="#fff"/><path d="M-5-21l5-10 5 10z" fill="#e63946"/><circle cy="-31" r="2" fill="#fff"/></g>
+<rect x="176" y="108" width="26" height="42" fill="#6b3f2a"/><rect x="172" y="103" width="34" height="8" rx="3" fill="#f1f8ff"/>
+<rect x="324" y="236" width="12" height="16" fill="#5a3322"/>
+<polygon points="330,110 372,170 288,170" fill="#0f6b4f"/><polygon points="330,138 384,210 276,210" fill="#0d5a42"/><polygon points="330,170 396,248 264,248" fill="#0b4c38"/>
+<path d="M330 110l12 16q-12 5-24 0zM330 138l16 22q-16 6-32 0zM330 170l20 28q-20 7-40 0z" fill="#eaf5ff"/>
+<polygon points="330,98 333,106 341,106 335,111 337,119 330,114 323,119 325,111 319,106 327,106" fill="#ffd166"/>
+<circle class="tw a" cx="318" cy="150" r="2.5" fill="#ff4d5a"/><circle class="tw b" cx="344" cy="182" r="2.5" fill="#ffd166"/><circle class="tw c" cx="308" cy="204" r="2.5" fill="#7cc4ff"/><circle class="tw a" cx="352" cy="226" r="2.5" fill="#ff4d5a"/>
+<circle class="toy" style="--d:19s" cx="316" cy="176" r="5" fill="#e63946"/><circle class="toy" style="--d:21.5s" cx="346" cy="200" r="5" fill="#4f9dff"/><circle class="toy" style="--d:24s" cx="322" cy="228" r="5" fill="#ffd166"/>
+<g class="gf" style="--d:140s"><rect x="274" y="236" width="18" height="14" fill="#e63946"/><rect x="281" y="236" width="4" height="14" fill="#ffd166"/></g><g class="gf" style="--d:141s"><rect x="372" y="239" width="14" height="11" fill="#2f6fe0"/><rect x="377" y="239" width="4" height="11" fill="#ffd166"/></g>
+<circle cx="520" cy="236" r="16" fill="#f1f8ff"/><circle cx="520" cy="212" r="12" fill="#f1f8ff"/><circle cx="520" cy="194" r="9" fill="#fff"/><rect x="511" y="178" width="18" height="9" fill="#241a2e"/><rect x="507" y="186" width="26" height="3" fill="#241a2e"/><path d="M510 202h20" stroke="#e63946" stroke-width="4"/><path d="M520 195l9 2-9 2z" fill="#ff8a3d"/><circle cx="517" cy="192" r="1.2" fill="#111"/><circle cx="523" cy="192" r="1.2" fill="#111"/><path d="M508 212l-14-6M532 212l14-6" stroke="#5a3322" stroke-width="2"/>
+<g class="pm" transform="translate(-90 250)"><g class="lg"><rect x="-5" y="-10" width="4" height="10" fill="#243b7a"/></g><g class="lg b"><rect x="1" y="-10" width="4" height="10" fill="#243b7a"/></g><rect x="-7" y="-28" width="14" height="19" rx="4" fill="#2f6fe0"/><circle cy="-34" r="6" fill="#f6d2b0"/><path d="M-7-37h14v-4a7 7 0 0 0-14 0z" fill="#2f6fe0"/><rect x="-9" y="-27" width="5" height="11" rx="2" fill="#8a5a33"/><rect x="5" y="-26" width="10" height="8" rx="1" fill="#ffd166"/></g>
+<g class="ch" transform="translate(700 250)"><g class="lg"><rect x="-4" y="-9" width="3.5" height="9" fill="#243b7a"/></g><g class="lg b"><rect x=".5" y="-9" width="3.5" height="9" fill="#243b7a"/></g><g class="hop"><rect x="-6" y="-25" width="12" height="17" rx="4" fill="#e63946"/><circle cy="-31" r="5.5" fill="#f6d2b0"/><path d="M-6-33a6 6 0 0 1 12 0z" fill="#2f6fe0"/><circle cy="-39.5" r="2.2" fill="#fff"/><path class="wv" d="M6-22l8-8" stroke="#e63946" stroke-width="3" stroke-linecap="round"/></g></g>
+<g class="dg" transform="translate(700 250)"><g class="lg"><rect x="-9" y="-8" width="3" height="8" fill="#a8703a"/><rect x="6" y="-8" width="3" height="8" fill="#a8703a"/></g><g class="lg b"><rect x="-5" y="-8" width="3" height="8" fill="#a8703a"/><rect x="10" y="-8" width="3" height="8" fill="#a8703a"/></g><ellipse cy="-12" rx="11" ry="6" fill="#c88a4a"/><circle cx="13" cy="-17" r="5.5" fill="#c88a4a"/><path d="M11-22l-3 6 5-1z" fill="#8a5a33"/><circle cx="17" cy="-17" r="1.6" fill="#241a2e"/><path class="tl" d="M-10-14q-7-6-5-12" stroke="#c88a4a" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+<g class="sl" transform="translate(700 8)"><use href="#fsd" x="-50" y="-10"/><use href="#fsd" x="-88" y="-14"/><path d="M-36-16h30" stroke="#ffd166"/><path d="M0-6q-4-14 6-16h26q8 0 6 10l-4 12z" fill="#c1121f"/><path d="M-6 0h46q6 0 6-6" stroke="#ffd166" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="30" cy="-26" r="8" fill="#7a5b2e"/></g>
+<rect y="250" width="600" height="50" fill="url(#fsg)"/>
+</svg></div>
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
@@ -1182,6 +1247,7 @@ caption{caption-side:bottom;text-align:left;padding:10px 14px;font-size:13px;col
 
 <div class="toasts" id="toasts" aria-live="polite"></div>
 
+<script>document.querySelector(".fs-story").style.setProperty("--off",(-Math.random()*180).toFixed(1)+"s");</script>
 <script>
 /* =========================================================================
    Onion Shop · НАСТРОЙКИ САЙТА
@@ -1575,7 +1641,7 @@ window.ONION = {
       try { localStorage.setItem('onion.theme', m); } catch (e) { }
       root.setAttribute('data-ui', m); Theme.sync();
     },
-    effective: function () { return /light/.test(getComputedStyle(root).colorScheme || '') ? 'light' : 'dark'; },
+    effective: function () { var u = root.getAttribute('data-ui'); if (u === 'light' || u === 'dark') return u; return root.getAttribute('data-theme') === 'light' ? 'light' : 'dark'; },
     sync: function () {
       var light = Theme.effective() === 'light';
       root.classList.toggle('is-light', light);
